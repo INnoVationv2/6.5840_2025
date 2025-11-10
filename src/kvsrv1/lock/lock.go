@@ -29,7 +29,7 @@ func (lk *Lock) Acquire() {
 			if val == lk.hostName {
 				return
 			} else if val != lk.hostName {
-				time.Sleep(time.Microsecond * 50)
+				time.Sleep(time.Microsecond * 2000)
 			}
 		}
 
